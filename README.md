@@ -107,11 +107,11 @@ Chrome extension that sends YouTube videos to your Watch2Gether room with a sing
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#699](https://github.com/NextSpark-js/nextspark/issues/699) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-2. 🔒 Closed issue [#698](https://github.com/NextSpark-js/nextspark/issues/698) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-3. 🗣 Commented on [#698](https://github.com/NextSpark-js/nextspark/issues/698#issuecomment-7559081104) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-4. 🔒 Closed issue [#697](https://github.com/NextSpark-js/nextspark/issues/697) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-5. 🗣 Commented on [#697](https://github.com/NextSpark-js/nextspark/issues/697#issuecomment-7559078901) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+1. ❗ Opened issue [#705](https://github.com/NextSpark-js/nextspark/issues/705) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+2. ❗ Opened issue [#704](https://github.com/NextSpark-js/nextspark/issues/704) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+3. ❗ Opened issue [#703](https://github.com/NextSpark-js/nextspark/issues/703) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+4. ❗ Opened issue [#702](https://github.com/NextSpark-js/nextspark/issues/702) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+5. ❗ Opened issue [#701](https://github.com/NextSpark-js/nextspark/issues/701) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
 <!--END_SECTION:activity-->
 
 ## 📫 Let's Connect!
