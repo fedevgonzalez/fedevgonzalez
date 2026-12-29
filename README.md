@@ -107,11 +107,11 @@ Chrome extension that sends YouTube videos to your Watch2Gether room with a sing
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#807](https://github.com/NextSpark-js/nextspark/pull/807) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-2. 💪 Opened PR [#11](https://github.com/fedevgonzalez/youtube-to-w2g/pull/11) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
-3. 💪 Opened PR [#10](https://github.com/fedevgonzalez/youtube-to-w2g/pull/10) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
-4. 🎉 Merged PR [#806](https://github.com/NextSpark-js/nextspark/pull/806) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-5. 💪 Opened PR [#806](https://github.com/NextSpark-js/nextspark/pull/806) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+1. 🎉 Merged PR [#14](https://github.com/fedevgonzalez/youtube-to-w2g/pull/14) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+2. 💪 Opened PR [#14](https://github.com/fedevgonzalez/youtube-to-w2g/pull/14) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+3. 🎉 Merged PR [#13](https://github.com/fedevgonzalez/youtube-to-w2g/pull/13) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+4. 🎉 Merged PR [#12](https://github.com/fedevgonzalez/youtube-to-w2g/pull/12) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+5. 🔒 Closed issue [#4](https://github.com/fedevgonzalez/youtube-to-w2g/issues/4) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
 <!--END_SECTION:activity-->
 
 ## 📫 Let's Connect!
