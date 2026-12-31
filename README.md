@@ -107,11 +107,11 @@ Chrome extension that sends YouTube videos to your Watch2Gether room with a sing
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#813](https://github.com/NextSpark-js/nextspark/pull/813) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-2. 🎉 Merged PR [#812](https://github.com/NextSpark-js/nextspark/pull/812) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-3. 🔒 Closed issue [#811](https://github.com/NextSpark-js/nextspark/issues/811) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-4. 🔒 Closed issue [#810](https://github.com/NextSpark-js/nextspark/issues/810) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
-5. 💪 Opened PR [#813](https://github.com/NextSpark-js/nextspark/pull/813) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+1. 💪 Opened PR [#2](https://github.com/fedevgonzalez/precio-real-amazon-argentina/pull/2) in [fedevgonzalez/precio-real-amazon-argentina](https://github.com/fedevgonzalez/precio-real-amazon-argentina)
+2. 💪 Opened PR [#15](https://github.com/fedevgonzalez/youtube-to-w2g/pull/15) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+3. 🎉 Merged PR [#813](https://github.com/NextSpark-js/nextspark/pull/813) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+4. 🎉 Merged PR [#812](https://github.com/NextSpark-js/nextspark/pull/812) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
+5. 🔒 Closed issue [#811](https://github.com/NextSpark-js/nextspark/issues/811) in [NextSpark-js/nextspark](https://github.com/NextSpark-js/nextspark)
 <!--END_SECTION:activity-->
 
 ## 📫 Let's Connect!
