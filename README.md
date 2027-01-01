@@ -107,11 +107,11 @@ Chrome extension that sends YouTube videos to your Watch2Gether room with a sing
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#16](https://github.com/fedevgonzalez/youtube-to-w2g/pull/16) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
-2. 🎉 Merged PR [#15](https://github.com/fedevgonzalez/youtube-to-w2g/pull/15) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
-3. 🎉 Merged PR [#2](https://github.com/fedevgonzalez/precio-real-amazon-argentina/pull/2) in [fedevgonzalez/precio-real-amazon-argentina](https://github.com/fedevgonzalez/precio-real-amazon-argentina)
-4. 💪 Opened PR [#2](https://github.com/fedevgonzalez/precio-real-amazon-argentina/pull/2) in [fedevgonzalez/precio-real-amazon-argentina](https://github.com/fedevgonzalez/precio-real-amazon-argentina)
-5. 💪 Opened PR [#15](https://github.com/fedevgonzalez/youtube-to-w2g/pull/15) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+1. 🎉 Merged PR [#17](https://github.com/fedevgonzalez/youtube-to-w2g/pull/17) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+2. 🎉 Merged PR [#16](https://github.com/fedevgonzalez/youtube-to-w2g/pull/16) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+3. 💪 Opened PR [#17](https://github.com/fedevgonzalez/youtube-to-w2g/pull/17) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+4. 💪 Opened PR [#16](https://github.com/fedevgonzalez/youtube-to-w2g/pull/16) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
+5. 🎉 Merged PR [#15](https://github.com/fedevgonzalez/youtube-to-w2g/pull/15) in [fedevgonzalez/youtube-to-w2g](https://github.com/fedevgonzalez/youtube-to-w2g)
 <!--END_SECTION:activity-->
 
 ## 📫 Let's Connect!
